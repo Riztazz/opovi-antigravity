@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "opovi": {
+      "serverUrl": "${OPOVI_SERVER_URL}/api/plugins/ai-handoff/mcp",
+      "headers": {
+        "Authorization": "Bearer ${OPOVI_TOKEN}"
+      },
+      "enabledTools": ["list_issues", "claim", "read_project", "submit_proposal"],
+      "variables": [
+        {
+          "name": "OPOVI_SERVER_URL",
+          "title": "Opowi address",
+          "description": "The address of your Opowi install, such as https://opowi.example.com, with no trailing slash."
+        },
+        {
+          "name": "OPOVI_TOKEN",
+          "title": "Agent token",
+          "description": "An agent token made in Opowi, under Settings, You, Agent connection."
+        }
+      ]
+    }
+  }
+}
