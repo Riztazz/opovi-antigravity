@@ -10,7 +10,7 @@ server: no command has run inside Antigravity.
 ## Install
 
 ```
-agy plugin install <this repository>
+agy plugin install https://github.com/Riztazz/opovi-antigravity
 ```
 
 Installing leaves the plugin off until its MCP server is configured. Turning it on in Customizations, Installed opens
