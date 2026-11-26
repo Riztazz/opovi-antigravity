@@ -9,13 +9,13 @@
       "variables": [
         {
           "name": "OPOVI_SERVER_URL",
-          "title": "Opowi address",
-          "description": "The address of your Opowi install, such as https://opowi.example.com, with no trailing slash."
+          "title": "Opovi address",
+          "description": "The address of your Opovi install, such as https://opovi.example.com, with no trailing slash."
         },
         {
           "name": "OPOVI_TOKEN",
           "title": "Agent token",
-          "description": "An agent token made in Opowi, under Settings, You, Agent connection."
+          "description": "An agent token made in Opovi, under Settings, You, Agent connection."
         }
       ]
     }

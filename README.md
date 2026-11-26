@@ -1,10 +1,10 @@
 # opovi-antigravity
 
-The Opowi plugin for Antigravity, the app and the `agy` CLI. A person sends AI issues from their Opowi world, then
+The Opovi plugin for Antigravity, the app and the `agy` CLI. A person sends AI issues from their Opovi world, then
 types a fetch command in Antigravity, and the agent serves them with the world's own skills. Nothing waits and nothing
 wakes.
 
-Status: built to `agy` 1.5.16's validator (`agy plugin validate --strict` passes). Not yet tried against a live Opowi
+Status: built to `agy` 1.5.16's validator (`agy plugin validate --strict` passes). Not yet tried against a live Opovi
 server: no command has run inside Antigravity.
 
 ## Install
@@ -18,12 +18,17 @@ a setup dialog that asks for two values:
 
 | Variable | What it is |
 |---|---|
-| `OPOVI_SERVER_URL` | The address of your Opowi install, with no trailing slash |
-| `OPOVI_TOKEN` | An agent token from Opowi, Settings, You, Agent connection |
+| `OPOVI_SERVER_URL` | The address of your Opovi install, with no trailing slash |
+| `OPOVI_TOKEN` | An agent token from Opovi, Settings, You, Agent connection |
 
 Antigravity keeps these values as plain text in `~/.gemini/config/config.json`, under
 `plugins.opovi.mcp.opovi_opovi.variables` (read from the key names of another installed plugin; the docs do not say).
-Treat the token as stored in plain text: it expires after 90 days, and Opowi revokes it on its own.
+Treat the token as stored in plain text: it expires after 90 days, and Opovi revokes it on its own.
+
+To set a new token, open the same dialog again (Customizations, Installed, the Opovi plugin) and paste it. The `agy`
+CLI has no command for it: `agy plugin --help` (1.5.16) lists list, import, install, uninstall, enable, disable,
+validate and link. Which steps were run: none. The dialog is described as this README had it before, and the config path
+above is read, not run: the plugin is not installed in the `agy` that was checked (2026-11-26).
 
 Then save the world's folder from the world's Agent connection panel, open it in Antigravity, and type a command.
 
@@ -62,11 +67,11 @@ off until its variables are set, and the plugin has no logo.
 
 Antigravity names a plugin's MCP server `<plugin name>_<server key>`, here `opovi_opovi`. A tool the agent has not
 loaded is called through `call_mcp_tool` with that `ServerName` and the tool's `ToolName`, and each skill says which
-server a tool lives on. `enabledTools` lists the four Opowi tools and hides every other tool of the server.
+server a tool lives on. `enabledTools` lists the four Opovi tools and hides every other tool of the server.
 
 ## What it may do
 
-- It calls four Opowi tools, all on the Opowi server: `list_issues`, `claim`, `read_project`, `submit_proposal`.
+- It calls four Opovi tools, all on the Opovi server: `list_issues`, `claim`, `read_project`, `submit_proposal`.
 - It holds no hook and no script.
 - It reads only the issues of the token's own person.
 - **It cannot pre-allow those tools.** A plugin has no setting for it, and Antigravity asks before an MCP tool unless

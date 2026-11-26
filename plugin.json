@@ -1,14 +1,14 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "opovi",
-  "displayName": "Opowi",
-  "version": "0.3.0",
-  "description": "Serve your open AI issues in your Opowi world, with the world's own skills: /opovi-fetch-list, /opovi-fetch-single and /opovi-fetch-all.",
+  "displayName": "Opovi",
+  "version": "0.3.1",
+  "description": "Serve your open AI issues in your Opovi world, with the world's own skills: /opovi-fetch-list, /opovi-fetch-single and /opovi-fetch-all.",
   "author": {
-    "name": "Opowi"
+    "name": "Opovi"
   },
   "keywords": [
-    "opowi",
+    "opovi",
     "world-building",
     "mcp"
   ]
