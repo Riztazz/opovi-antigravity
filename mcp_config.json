@@ -10,7 +10,7 @@
         {
           "name": "OPOVI_SERVER_URL",
           "title": "Opovi address",
-          "description": "The address of your Opovi install, such as https://opovi.example.com, with no trailing slash."
+          "description": "The address of your Opovi install, with no trailing slash: https://opovi.app for the hosted install, or your own install's address."
         },
         {
           "name": "OPOVI_TOKEN",

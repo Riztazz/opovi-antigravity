@@ -18,8 +18,12 @@ a setup dialog that asks for two values:
 
 | Variable | What it is |
 |---|---|
-| `OPOVI_SERVER_URL` | The address of your Opovi install, with no trailing slash |
+| `OPOVI_SERVER_URL` | The address of your Opovi install, with no trailing slash: `https://opovi.app` for the hosted install, or your own install's address |
 | `OPOVI_TOKEN` | An agent token from Opovi, Settings, You, Agent connection |
+
+The dialog starts empty: Antigravity's plugin variables take a name, a title, a description and a link, and no
+default, so paste `https://opovi.app` into `OPOVI_SERVER_URL` unless you run your own install. To move to another
+install later, open the same dialog and change the address.
 
 Antigravity keeps these values as plain text in `~/.gemini/config/config.json`, under
 `plugins.opovi.mcp.opovi_opovi.variables` (read from the key names of another installed plugin; the docs do not say).
