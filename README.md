@@ -34,7 +34,7 @@ CLI has no command for it: `agy plugin --help` (1.5.16) lists list, import, inst
 validate and link. Which steps were run: none. The dialog is described as this README had it before, and the config path
 above is read, not run: the plugin is not installed in the `agy` that was checked (2026-11-26).
 
-Then save the world's folder from the world's Agent connection panel, open it in Antigravity, and type a command.
+Then open Antigravity in any folder and type a command. No folder is saved from Opovi: the world's role and skills are read from the server with `read_harness`, and a world's skills no longer register as native skills in a folder.
 
 ## Commands
 
@@ -59,7 +59,7 @@ proves that.
 plugin.json                       the manifest: name "opovi", version from the kit
 mcp_config.json                   server "opovi": serverUrl ${OPOVI_SERVER_URL}/api/plugins/ai-handoff/mcp,
                                   headers { "Authorization": "Bearer ${OPOVI_TOKEN}" },
-                                  variables OPOVI_SERVER_URL and OPOVI_TOKEN, enabledTools the six below
+                                  variables OPOVI_SERVER_URL and OPOVI_TOKEN, enabledTools the seven below
 skills/opovi-<name>/SKILL.md      the three commands, written by opovi-agent-kit's sync.py
 KIT_VERSION                       the kit version these skills came from
 ```
@@ -71,12 +71,12 @@ off until its variables are set, and the plugin has no logo.
 
 Antigravity names a plugin's MCP server `<plugin name>_<server key>`, here `opovi_opovi`. A tool the agent has not
 loaded is called through `call_mcp_tool` with that `ServerName` and the tool's `ToolName`, and each skill says which
-server a tool lives on. `enabledTools` lists the six Opovi tools and hides every other tool of the server.
+server a tool lives on. `enabledTools` lists the seven Opovi tools and hides every other tool of the server.
 
 ## What it may do
 
-- It calls six Opovi tools, all on the Opovi server: `list_issues`, `claim`, `read_project`, `read_map_format`,
-  `read_map`, `submit_proposal`.
+- It calls seven Opovi tools, all on the Opovi server: `list_issues`, `claim`, `read_project`, `read_harness`,
+  `read_map_format`, `read_map`, `submit_proposal`.
 - It holds no hook and no script.
 - It reads only the issues of the token's own person.
 - **It cannot pre-allow those tools.** A plugin has no setting for it, and Antigravity asks before an MCP tool unless
