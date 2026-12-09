@@ -5,7 +5,7 @@
       "headers": {
         "Authorization": "Bearer ${OPOVI_TOKEN}"
       },
-      "enabledTools": ["list_issues", "claim", "read_project", "submit_proposal"],
+      "enabledTools": ["list_issues", "claim", "read_project", "read_map_format", "read_map", "submit_proposal"],
       "variables": [
         {
           "name": "OPOVI_SERVER_URL",

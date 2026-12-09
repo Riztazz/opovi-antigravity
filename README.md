@@ -59,7 +59,7 @@ proves that.
 plugin.json                       the manifest: name "opovi", version from the kit
 mcp_config.json                   server "opovi": serverUrl ${OPOVI_SERVER_URL}/api/plugins/ai-handoff/mcp,
                                   headers { "Authorization": "Bearer ${OPOVI_TOKEN}" },
-                                  variables OPOVI_SERVER_URL and OPOVI_TOKEN, enabledTools the four below
+                                  variables OPOVI_SERVER_URL and OPOVI_TOKEN, enabledTools the six below
 skills/opovi-<name>/SKILL.md      the three commands, written by opovi-agent-kit's sync.py
 KIT_VERSION                       the kit version these skills came from
 ```
@@ -71,11 +71,12 @@ off until its variables are set, and the plugin has no logo.
 
 Antigravity names a plugin's MCP server `<plugin name>_<server key>`, here `opovi_opovi`. A tool the agent has not
 loaded is called through `call_mcp_tool` with that `ServerName` and the tool's `ToolName`, and each skill says which
-server a tool lives on. `enabledTools` lists the four Opovi tools and hides every other tool of the server.
+server a tool lives on. `enabledTools` lists the six Opovi tools and hides every other tool of the server.
 
 ## What it may do
 
-- It calls four Opovi tools, all on the Opovi server: `list_issues`, `claim`, `read_project`, `submit_proposal`.
+- It calls six Opovi tools, all on the Opovi server: `list_issues`, `claim`, `read_project`, `read_map_format`,
+  `read_map`, `submit_proposal`.
 - It holds no hook and no script.
 - It reads only the issues of the token's own person.
 - **It cannot pre-allow those tools.** A plugin has no setting for it, and Antigravity asks before an MCP tool unless
