@@ -12,6 +12,7 @@
         "read_harness",
         "read_map_format",
         "read_map",
+        "read_pictures",
         "submit_proposal"
       ],
       "variables": [
