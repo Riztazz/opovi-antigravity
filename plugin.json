@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "opovi",
   "displayName": "Opovi",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Serve your open AI issues in your Opovi world, with the world's own skills: /opovi-fetch-list, /opovi-fetch-single and /opovi-fetch-all.",
   "author": {
     "name": "Opovi"
