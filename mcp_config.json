@@ -13,7 +13,8 @@
         "read_map_format",
         "read_map",
         "read_pictures",
-        "submit_proposal"
+        "submit_proposal",
+        "end_round"
       ],
       "variables": [
         {
