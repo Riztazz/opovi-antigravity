@@ -14,7 +14,8 @@
         "read_map",
         "read_pictures",
         "submit_proposal",
-        "end_round"
+        "end_round",
+        "stop"
       ],
       "variables": [
         {
